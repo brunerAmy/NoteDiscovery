@@ -350,3 +350,19 @@ MIT License - Free to use, modify, and distribute.
 ---
 
 Made with ❤️ for the self-hosting community
+
+
+## Environment Variables
+
+| Variable | Required | Default | Description |
+|----------|----------|---------|-------------|
+| `NoteDiscovery_PORT` | No | `8080` | HTTP listen port |
+| `NoteDiscovery_DATABASE_URL` | **Yes** | — | JDBC connection string |
+| `NoteDiscovery_DATABASE_brunerAmyNAME` | No | `postgres` | DB username |
+| `NoteDiscovery_DATABASE_PASSWORD` | **Yes** | — | DB password |
+| `NoteDiscovery_REDIS_URL` | No | — | Redis URL (enables caching) |
+| `NoteDiscovery_JWT_SECRET` | **Yes** | — | Signing key for JWT |
+| `NoteDiscovery_LOG_LEVEL` | No | `INFO` | `DEBUG`, `INFO`, `WARN`, `ERROR` |
+| `NoteDiscovery_FEATURE_*` | No | varies | Enable/disable individual features |
+
+Tip: Use a `.env` file locally — it's gitignored automatically.
