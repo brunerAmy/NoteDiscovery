@@ -366,3 +366,13 @@ Made with ❤️ for the self-hosting community
 | `NoteDiscovery_FEATURE_*` | No | varies | Enable/disable individual features |
 
 Tip: Use a `.env` file locally — it's gitignored automatically.
+
+
+## How to Contribute
+1. Fork this repository
+2. Create a feature branch: `git checkout -b feature/awesome-feature`
+3. Commit your changes with clear messages
+4. Open a PR against the main branch
+5. Respond to review comments
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
